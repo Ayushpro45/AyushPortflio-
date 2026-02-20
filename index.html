@@ -13,27 +13,7 @@
     <!-- Google Font -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 
-    <!-- AOS Animation CSS -->
-    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-
-    <!-- External CSS -->
     <link rel="stylesheet" href="styles.css">
-
-    <!-- Internal CSS -->
-    <style>
-        h2.section-title {
-            font-weight: 600;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-        }
-
-        .card-custom {
-            border: none;
-            border-radius: 18px;
-            background-color: #ffffff;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-        }
-    </style>
 </head>
 
 <body>
@@ -42,37 +22,25 @@
 <header class="header-bg py-4">
     <div class="container">
         <div class="row align-items-center">
-
-            <!-- Profile Image -->
-            <div class="col-md-3 text-center text-md-start" data-aos="zoom-in">
-                <img
-                    src="profile.jpg"
-                    alt="Profile Photo"
-                    class="profile-img-top"
-                    style="border: 4px solid #cdb4db;"  <!-- Inline CSS -->
-                >
+            <div class="col-md-3 text-center text-md-start">
+                <img src="profile.jpg" alt="Profile Photo" class="profile-img-top">
             </div>
-
-            <!-- Name, Roles & Desire -->
-            <div class="col-md-9 mt-3 mt-md-0" data-aos="fade-left">
+            <div class="col-md-9">
                 <h1 class="fw-bold mb-1">Ayush Lokhande</h1>
-
                 <p class="lead mb-1">
                     Second Year B.Tech INFT Student <br>
                     Senior Reporter at VESITConnect | Jr. Public Relations Officer at QuestIT
                 </p>
-
                 <p class="desire-text">
                     The only desire I have is owning a BMW (Bayerische Motoren Werke).
                 </p>
             </div>
-
         </div>
     </div>
 </header>
 
-<!-- ABOUT ME -->
-<section class="container my-5" data-aos="fade-up">
+<!-- ABOUT -->
+<section class="container my-5">
     <h2 class="section-title">About Me</h2>
     <p class="description-text">
         I am a second-year B.Tech student specializing in Information Technology
@@ -83,11 +51,11 @@
     </p>
 </section>
 
-<!-- INFORMATION SECTIONS -->
+<!-- INFORMATION SECTION -->
 <section class="container my-5">
     <div class="row g-4">
 
-        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+        <div class="col-md-6">
             <div class="card p-4 card-custom">
                 <h2 class="section-title">Hobbies</h2>
                 <p>
@@ -98,7 +66,7 @@
             </div>
         </div>
 
-        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+        <div class="col-md-6">
             <div class="card p-4 card-custom">
                 <h2 class="section-title">Passion</h2>
                 <p>
@@ -109,7 +77,7 @@
             </div>
         </div>
 
-        <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+        <div class="col-md-6">
             <div class="card p-4 card-custom">
                 <h2 class="section-title">Past Work</h2>
                 <p>
@@ -120,7 +88,7 @@
             </div>
         </div>
 
-        <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+        <div class="col-md-6">
             <div class="card p-4 card-custom">
                 <h2 class="section-title">Social Life</h2>
                 <p>
@@ -131,47 +99,71 @@
             </div>
         </div>
 
+        <!-- Achievements -->
+        <div class="col-md-6">
+            <div class="card p-4 card-custom">
+                <h2 class="section-title">Achievements</h2>
+                <p id="achievementText">
+                    Click below to view my key academic achievements.
+                </p>
+                <button id="achievementBtn" class="btn btn-outline-dark">
+                    More
+                </button>
+            </div>
+        </div>
+
+        <!-- Goals -->
+        <div class="col-md-6">
+            <div class="card p-4 card-custom">
+                <h2 class="section-title">Goals</h2>
+
+                <input type="text" id="goalInput"
+                       class="form-control mb-3"
+                       placeholder="Enter a new goal...">
+
+                <div class="mb-3">
+                    <button id="addGoalBtn" class="btn btn-success me-2">
+                        Add Goal
+                    </button>
+                    <button id="removeGoalBtn" class="btn btn-danger">
+                        Remove Last Goal
+                    </button>
+                </div>
+
+                <ul id="goalList" class="list-unstyled"></ul>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Theme Section -->
+<section class="container my-5">
+    <div class="card p-4 card-custom text-center">
+        <h2 class="section-title">Theme</h2>
+        <button class="btn btn-light border me-2 theme-btn" data-theme="default">Default</button>
+        <button class="btn btn-dark me-2 theme-btn" data-theme="dark">Dark</button>
+        <button class="btn btn-primary me-2 theme-btn" data-theme="blue">Blue</button>
+        <button class="btn btn-success theme-btn" data-theme="green">Green</button>
     </div>
 </section>
 
 <!-- FOOTER -->
-<footer class="text-center py-4 footer-bg" data-aos="fade-up">
-    <p class="mb-3 fw-semibold">Connect with me</p>
-
+<footer class="text-center py-4 footer-bg">
+    <p class="fw-semibold">Connect with me</p>
     <div class="social-icons">
-        <a
-            href="https://www.instagram.com/ayush_l07?igsh=ZW90Z2kwMnlwNDQw"
-            target="_blank"
-            aria-label="Instagram"
-            class="social-link"
-        >
+        <a href="https://www.instagram.com/ayush_l07" target="_blank" class="social-link">
             <i class="bi bi-instagram"></i>
         </a>
-
-        <a
-            href="https://www.linkedin.com/in/ayush-lokhande-33306433b"
-            target="_blank"
-            aria-label="LinkedIn"
-            class="social-link"
-        >
+        <a href="https://www.linkedin.com/in/ayush-lokhande-33306433b" target="_blank" class="social-link">
             <i class="bi bi-linkedin"></i>
         </a>
     </div>
-
     <p class="mt-3 small text-muted">
         © 2026 Ayush Lokhande. All rights reserved.
     </p>
 </footer>
 
-<!-- AOS JS -->
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-<script>
-    AOS.init({
-        duration: 900,
-        easing: 'ease-in-out',
-        once: true
-    });
-</script>
-
+<script src="script.js"></script>
 </body>
 </html>
